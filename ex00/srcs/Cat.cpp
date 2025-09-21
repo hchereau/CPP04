@@ -2,23 +2,23 @@
 
 Cat::Cat() {
 	type = "Cat";
-	std::cout << "Cat constructed" << std::endl;
+	std::cout << "Cat constructed\n";
 }
 
 Cat::Cat(const Cat& other) : Animal(other) {
-	std::cout << "Cat copied" << std::endl;
+	std::cout << "Cat copied\n";
 }
 
 Cat& Cat::operator=(const Cat& other) {
 	Animal::operator=(other);
-	std::cout << "Cat assigned" << std::endl;
+	std::cout << "Cat assigned\n";
 	return *this;
 }
 
 Cat::~Cat() {
-	std::cout << "Cat destructed" << std::endl;
+	std::cout << "Cat destructed\n";
 }
 
 void Cat::makeSound() const {
-	std::cout << "Meow!" << std::endl;
+	std::cout << "Meow!\n";
 }

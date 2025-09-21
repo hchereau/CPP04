@@ -6,7 +6,9 @@ PATH_SRCS := srcs
 
 SRCS += main.cpp
 SRCS += Animal.cpp
+SRCS += WrongAnimal.cpp
 SRCS += Cat.cpp
+SRCS += WrongCat.cpp
 SRCS += Dog.cpp
 
 vpath %.cpp $(PATH_SRCS)

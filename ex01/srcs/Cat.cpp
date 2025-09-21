@@ -13,7 +13,8 @@ Cat& Cat::operator=(const Cat& other) {
 	std::cout << "Cat assigned\n";
 	if (this != &other) {
 		Animal::operator=(other);
-		*_brain = *other._brain; // deep copy
+		delete _brain;
+		_brain = new Brain(*other._brain);
 	}
 	return *this;
 }
